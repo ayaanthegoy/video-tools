@@ -1,0 +1,36 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Inter;font-weight:500;src:url(fonts/Inter-2.ttf)}@font-face{font-family:Inter;font-weight:600;src:url(fonts/Inter-3.ttf)}
+@font-face{font-family:Inter;font-weight:700;src:url(fonts/Inter-4.ttf)}@font-face{font-family:Inter;font-weight:800;src:url(fonts/Inter-5.ttf)}
+@font-face{font-family:InsI;src:url(fonts/InstrumentSerif-1.ttf)}@font-face{font-family:Caveat;src:url(fonts/Caveat-1.ttf)}
+@font-face{font-family:Space;src:url(fonts/SpaceGrotesk-1.ttf)}@font-face{font-family:Play;src:url(fonts/PlayfairDisplay-1.ttf)}
+@font-face{font-family:Syne;src:url(fonts/Syne-1.ttf)}@font-face{font-family:DM;src:url(fonts/DMSerifDisplay-1.ttf)}
+@font-face{font-family:Brico;src:url(fonts/BricolageGrotesque-1.ttf)}@font-face{font-family:Mono;src:url(fonts/JetBrainsMono-1.ttf)}
+@font-face{font-family:Pac;src:url(fonts/Pacifico-1.ttf)}@font-face{font-family:Anton;src:url(fonts/Anton-1.ttf)}
+@font-face{font-family:Frau;src:url(fonts/Fraunces-1.ttf)}@font-face{font-family:Unb;src:url(fonts/Unbounded-1.ttf)}
+:root{--ink:#14263d;--coral:#1f6fe5;--teal:#119c8c;--cream:#f1f7fb;--sand:#efe2c9}
+*{box-sizing:border-box;margin:0}html,body{width:1920px;height:1080px;overflow:hidden;background:var(--cream);font-family:Inter;color:var(--ink)}
+.abs,.sc,.bg,.in{position:absolute}.sc,.bg,.in{inset:0}.in{will-change:transform;transform-origin:50% 50%}
+.bg{overflow:hidden}.blob{position:absolute;border-radius:50%;width:1300px;height:1300px;will-change:transform}
+.cap{position:absolute;font-weight:600;letter-spacing:-.03em;line-height:1.12;white-space:nowrap}
+.ln{display:block}.w{display:inline-block;margin:0 .135em;will-change:transform,filter,opacity;position:relative}
+.ctr{text-align:center}.sm{opacity:.82;font-weight:600}
+.insi{font-family:InsI;font-style:normal;font-weight:400;letter-spacing:-.02em}.hand{font-family:Caveat;letter-spacing:-.01em}.space{font-family:Space;letter-spacing:-.05em}
+.play{font-family:Play;letter-spacing:-.02em}.syne{font-family:Syne;letter-spacing:-.04em}.dm{font-family:DM;font-weight:400;letter-spacing:-.01em}
+.brico{font-family:Brico;letter-spacing:-.04em}.mono{font-family:Mono;letter-spacing:-.06em}.pac{font-family:Pac;font-weight:400;letter-spacing:0}
+.anton{font-family:Anton;font-weight:400;letter-spacing:0;text-transform:uppercase}.frau{font-family:Frau;letter-spacing:-.03em}.unb{font-family:Unb;letter-spacing:-.06em}
+.co{color:var(--coral)}.te{color:var(--teal)}.wh{color:#fff}.ye{color:#ffe066}.mi{color:#8ff0df}
+.stepn{font:800 .62em/1.55em Inter!important;width:1.55em;height:1.55em;border-radius:50%;background:var(--ink);color:#fff;text-align:center;vertical-align:.16em;letter-spacing:0;margin-right:.35em!important}
+.pill{background:var(--ink);color:#fff;border-radius:999px;padding:.06em .42em .1em}
+.hl i{position:absolute;left:-.1em;right:-.1em;bottom:.08em;height:.36em;background:#ffe066;border-radius:.1em;z-index:-1;transform-origin:0 50%}
+.ul i{position:absolute;left:0;right:0;bottom:-.02em;height:.07em;background:currentColor;border-radius:1em;transform-origin:0 50%}
+.card{position:absolute;background:#fff;border-radius:40px;box-shadow:0 40px 90px -20px rgba(15,45,80,.28),0 6px 18px rgba(15,45,80,.08);will-change:transform}
+.rep{width:560px;height:760px;padding:44px;overflow:hidden}.rep h3{font:400 46px DM}.rep .m{font:600 17px Inter;opacity:.5;margin-top:4px}
+.tiles{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px;position:absolute;left:44px;right:44px;top:470px}
+.tile{background:#eff5fa;border-radius:20px;height:112px;text-align:center;padding-top:12px;font:700 14px Inter}.tile b{display:block;font:400 42px 'Segoe UI Emoji';line-height:54px}
+.phone{position:absolute;width:450px;height:930px;border-radius:72px;background:#0d0f14;box-shadow:0 0 0 3px #4b4f58,0 70px 120px -30px rgba(10,30,60,.5);padding:15px;will-change:transform}
+.scr{position:absolute;inset:15px;border-radius:58px;overflow:hidden;background:#fff}.scr>div{position:absolute;inset:0}
+.isl{position:absolute;left:50%;top:30px;width:118px;height:33px;margin-left:-59px;background:#000;border-radius:20px;z-index:9}
+.bub{position:absolute;left:18px;right:56px;background:#fff;border-radius:6px 24px 24px 24px;padding:20px 22px;font:500 20px/1.36 Inter;box-shadow:0 2px 4px rgba(0,0,0,.08)}
+.f{position:absolute;left:30px;right:30px;height:88px;border-radius:22px;background:#eef4f9;padding:14px 20px;font:600 15px Inter;color:#14263d88}.f b{display:block;font:700 23px Inter;color:var(--ink);margin-top:5px;white-space:nowrap}
+</style></head><body><div id="stage"></div>
+<script src="gsap.min.js"></script><script src="scenes.js"></script></body></html>
